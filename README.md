@@ -18,7 +18,7 @@
 ### Publications
 
 - **VLDBJ (Under Review, Nov 2026)** — One manuscript currently under review at *The VLDB Journal*.
-- **IEEE WoWMoM 2026** (First Author) — *CoST: An Efficient and Error-Bounded Compression Algorithm for Streaming Trajectories*. **Zihang Xu**, Qinqin Zhou, Zheng Li, Ruiyuan Li, Huajun He, Yu Zheng. [[DOI](https://doi.org/10.1109/WOWMOM69805.2026.00023)] [[Code](https://github.com/liikeuforever/CoST_traj)]
+- **IEEE WoWMoM 2026** (CCF-C · First Author) — *CoST: An Efficient and Error-Bounded Compression Algorithm for Streaming Trajectories*. **Zihang Xu**, Qinqin Zhou, Zheng Li, Ruiyuan Li, Huajun He, Yu Zheng. [[DOI](https://doi.org/10.1109/WOWMOM69805.2026.00023)] [[Code](https://github.com/liikeuforever/CoST_traj)]
 - **IEEE ICDE 2024** (CCF-A) — *TMan: A High-Performance Trajectory Data Management System Based on Key-Value Stores*. Huajun He, **Zihang Xu**, Ruiyuan Li, Jie Bao, Tianrui Li, Yu Zheng. [[DOI](https://doi.org/10.1109/ICDE60146.2024.00376)]
 
 ### Contact
